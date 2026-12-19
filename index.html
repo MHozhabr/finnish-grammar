@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finnish Grammar A1 to C2</title>
+<meta name="description" content="Interactive Finnish grammar topics from A1 to C2 with short summaries, examples and quizzes.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Finnish Grammar <span class="accent">A1 to C2</span></h1>
+    <p class="sub">Short summaries, clear examples and quick quizzes for every level.</p>
+    <div class="progress-row">
+      <span id="progressText">0 topics finished</span>
+      <div class="bar"><div id="progressBar"></div></div>
+      <button id="randomBtn" class="btn primary" type="button">Random quiz</button>
+      <button id="mistakesBtn" class="btn" type="button">Mistakes <span id="mistakeCount" class="badge">0</span></button>
+    </div>
+    <div class="search-row">
+      <input id="search" type="search" placeholder="Search topics, forms or examples" aria-label="Search topics">
+    </div>
+    <div class="ask-row">
+      <input id="ask" type="text" placeholder="Ask the notes, for example: when do I use the partitive?" aria-label="Ask the notes">
+      <button id="askBtn" class="btn" type="button">Ask</button>
+    </div>
+    <div id="askResults" class="ask-results" hidden></div>
+    <nav id="levels" class="levels" aria-label="Level filter"></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="listView">
+    <p id="countText" class="count"></p>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>No topics match. Try a shorter search.</p>
+  </section>
+
+  <section id="topicView" hidden>
+    <button id="backBtn" class="btn" type="button">Back to topics</button>
+    <article id="topicBody" class="topic"></article>
+  </section>
+
+  <section id="quizView" hidden>
+    <button id="quizBackBtn" class="btn" type="button">Back</button>
+    <article class="topic">
+      <h2 id="quizTitle">Quiz</h2>
+      <p id="quizMeta" class="count"></p>
+      <div id="quizBody"></div>
+    </article>
+  </section>
+
+  <section id="mistakesView" hidden>
+    <button id="mistakesBackBtn" class="btn" type="button">Back to topics</button>
+    <article class="topic">
+      <h2>Your mistakes</h2>
+      <p class="count">Answer a mistake correctly and it leaves this list. Miss it again and it comes back.</p>
+      <div id="mistakesBody"></div>
+    </article>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Topic structure and deep dives are based on Uusi kielemme at <a href="https://uusikielemme.fi/finnish-grammar" rel="noopener">uusikielemme.fi</a>. Summaries here are written in own words. Progress is saved in your browser.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
