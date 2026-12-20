@@ -6,7 +6,7 @@ Live app: https://mhozhabr.github.io/finnish-grammar/
 
 ## Features
 
-- 64 grammar topics organised by level, A1 to C2, with level filters
+- 65 grammar topics organised by level, A1 to C2, with level filters
 - Search across topics, forms and examples
 - Ask the notes box that finds the closest matching topics
 - Quiz for every topic, plus a random quiz
