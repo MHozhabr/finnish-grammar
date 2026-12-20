@@ -1062,6 +1062,69 @@ window.TOPICS = [
  {
   "examples": [
    {
+    "en": "The room is small, but the family's room is big.",
+    "fi": "Huone on pieni, mutta perheen huone on iso."
+   },
+   {
+    "en": "I do not know the customer's question.",
+    "fi": "En tiedä asiakkaan kysymystä."
+   },
+   {
+    "en": "The woman's phone is on the table.",
+    "fi": "Naisen puhelin on pöydällä."
+   }
+  ],
+  "id": "noun-word-types-by-ending",
+  "level": "A2",
+  "quiz": [
+   {
+    "answer": 1,
+    "options": [
+     "huoneta",
+     "huonetta",
+     "huonea",
+     "huoneen"
+    ],
+    "q": "En näe ___. (huone, room)",
+    "why": "Words ending in -e double the e in the stem, huonee-, but the partitive is huonetta."
+   },
+   {
+    "answer": 2,
+    "options": [
+     "asiakastaa",
+     "asiakaan",
+     "asiakasta",
+     "asiakkaan"
+    ],
+    "q": "En tunne ___. (asiakas, customer)",
+    "why": "Words ending in -as have a kka stem in the genitive, asiakkaan, and the partitive is asiakasta."
+   }
+  ],
+  "rules": [
+   "Golden rule: learn three forms together for every noun, nominative, genitive and partitive, for example huone, huoneen, huonetta. The genitive stem is used for most other cases, huoneessa and huoneesta.",
+   "Words ending in -e: add e to make the stem, partitive -tta or -ttä. Huone, huoneen, huonetta; perhe, perheen, perhettä; vene, veneen, venettä; kone, koneen, konetta; taide, taiteen, taidetta.",
+   "Words ending in -i, family A, i stays i: kahvi, kahvin, kahvia; bussi, bussin, bussia; pankki, pankin, pankkia; posti, postin, postia; hotelli, hotellin, hotellia. Many newer or borrowed-feeling words belong here.",
+   "Words ending in -i, family B, i changes to e: kieli, kielen, kieltä; vesi, veden, vettä; lapsi, lapsen, lasta; talvi, talven, talvea; meri, meren, merta; veri, veren, verta; nimi, nimen, nimeä; järvi, järven, järveä. Many old core words belong here.",
+   "There is no reliable spelling rule that separates the two -i families, so memorise the family with the word. For a new word, family A is the safer guess.",
+   "Words ending in -si: replace si with de in the stem, partitive -tta or -ttä. Uusi, uuden, uutta; käsi, käden, kättä; vuosi, vuoden, vuotta; kuukausi, kuukauden, kuukautta; viisi, viiden, viittä.",
+   "Words ending in -as or -äs: drop s and double the a or ä in the stem, partitive -ta or -tä. Asiakas, asiakkaan, asiakasta; rakas, rakkaan, rakasta; kangas, kankaan, kangasta; taivas, taivaan, taivasta; opas, oppaan, opasta.",
+   "Words ending in -is: drop s and double the i in the stem, partitive -ta or -tä. Kaunis, kauniin, kaunista; kallis, kalliin, kallista; valmis, valmiin, valmista.",
+   "Words ending in -us or -ys, kse-stem family, often actions from verbs: replace s with kse. Kysymys, kysymyksen, kysymystä; vastaus, vastauksen, vastausta; kokous, kokouksen, kokousta; harjoitus, harjoituksen, harjoitusta.",
+   "Words ending in -us or -ys, de-stem family, often feelings and qualities: replace s with de, partitive doubles the t. Rakkaus, rakkauden, rakkautta; vapaus, vapauden, vapautta; oikeus, oikeuden, oikeutta; totuus, totuuden, totuutta.",
+   "Words ending in -nen: replace nen with se in the stem. Nainen, naisen, naista; ihminen, ihmisen, ihmistä; keltainen, keltaisen, keltaista; suomalainen, suomalaisen, suomalaista.",
+   "Words ending in -in or -än insert me before the ending: puhelin, puhelimen, puhelinta; avain, avaimen, avainta; sydän, sydämen, sydäntä. Memorise the common ones.",
+   "Words ending in -ton or -tön, meaning without: replace ton with ttoma and tön with ttömä. Onneton, onnettoman, onnetonta; koditon, kodittoman, koditonta; äänetön, äänettömän, äänetöntä.",
+   "Words ending in -ut or -yt: replace t with e in the stem, partitive -tta or -ttä. Lyhyt, lyhyen, lyhyttä; väsynyt, väsyneen, väsynyttä; kevyt, kevyen, kevyttä.",
+   "Practise by saying the triplet out loud for each new noun: huone, huoneen, huonetta. The stem then sticks with the word instead of being a separate rule."
+  ],
+  "source": "https://uusikielemme.fi/word-types-overview-of-wordtypes-sanatyypit",
+  "summary": "Nouns and adjectives fall into word types, sanatyypit, named by their ending. The type tells you how the stem changes before case endings, so huone, asiakas and kysymys each follow their own pattern.",
+  "title": "Noun word types by ending (sanatyypit)",
+  "trap": "The same ending can behave in two ways. Kahvi keeps its i, kahvin and kahvia, but kieli changes to kielen and kieltä. Kysymys takes a kse stem, kysymyksen, while rakkaus takes a de stem, rakkauden. Learn the three forms with the word."
+ },
+ {
+  "examples": [
+   {
     "en": "I am eating an apple (action in progress).",
     "fi": "Syön omenaa."
    },
